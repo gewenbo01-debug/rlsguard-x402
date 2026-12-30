@@ -1,0 +1,31 @@
+{
+  "name": "rlsguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB Postgres & Supabase Row-Level Security (RLS), SECURITY DEFINER RPC & multi-tenant policy firewall, auto-hardener & CI gate via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "rlsguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "supabase-rls",
+    "postgres-rls",
+    "row-level-security",
+    "security-definer",
+    "multi-tenant-security",
+    "sql-migration-audit",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
