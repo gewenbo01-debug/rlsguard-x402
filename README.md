@@ -1,5 +1,7 @@
 # RLSGuard x402 · Postgres & Supabase RLS Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-rlsguard-x402-3452704f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-rlsguard-x402-3452704f)
+
 Zero-DB 10-rule PostgreSQL & Supabase Row-Level Security (RLS), `SECURITY DEFINER` RPC, `user_metadata` JWT claim escalation, and `security_invoker` view auditor, auto-hardener & CI PR gate.
 
 ## Links
